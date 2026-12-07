@@ -6,8 +6,12 @@ Computational neuroscience, electrophysiology and quantitative analysis.
 
 | Project | Focus |
 |---|---|
-| Auditory cortical ageing | Neural coding, ageing and sensory processing |
-| Cerebellar and basal ganglia networks | Electrophysiology and motor behaviour |
+| [Auditory Cortex Ageing](projects/Auditory-Cortex-Ageing/) | Neural coding, ageing and sensory processing |
+| [Cerebello-Basal Ganglia Networks](projects/Cerebello-Basal-Ganglia-Networks/) | Electrophysiology and motor behaviour |
+| [DeepLabCut Behavioral Analysis](projects/DeepLabCut-Behavioral-Analysis/) | Pose estimation and behavioural tracking |
+| [Neuroscience Analysis Toolbox](projects/Neuroscience-Analysis-Toolbox/) | Quantitative methods |
+| [Custom Neuroscience Hardware](projects/Custom-Neuroscience-Hardware/) | Arduino and experimental instrumentation |
+| [Zebrafish Calcium Imaging](projects/Zebrafish-Calcium-Imaging/) | Calcium imaging |
 
 ## Code catalogue
 
